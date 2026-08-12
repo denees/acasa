@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Acasă",
+    "slug": "acasa-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#F5EFE1",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F5EFE1"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.acasa.app"
+    },
+    "android": {
+      "package": "com.acasa.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#1E3A44",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

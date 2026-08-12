@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acasă — someone to check on home, when you can't</title>
+<meta name="description" content="Book a vetted local helper in Chișinău to check on family back home. Photo and location proof, every visit.">
+<meta name="theme-color" content="#1E3A44">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1E3A44; --ink-soft:#3A3530; --plaster:#F5EFE1; --plaster-deep:#EDE3CE;
+  --gold:#C9902E; --gold-soft:#E8C77E; --clay:#8B3A2B; --sage:#6B7A5E; --sage-soft:#DCE3D6;
+  --white:#FFFFFF;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Karla',sans-serif;color:var(--ink-soft);background:var(--plaster);line-height:1.5;-webkit-font-smoothing:antialiased;}
+h1,h2,h3{font-family:'Fraunces',serif;color:var(--ink);font-weight:600;line-height:1.12;}
+.mono{font-family:'IBM Plex Mono',monospace;}
+a{color:inherit;}
+.icon{width:20px;height:20px;flex-shrink:0;}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px;}
+section{padding:88px 0;}
+@media (max-width:640px){ section{padding:56px 0;} .wrap{padding:0 20px;} }
+
+/* nav */
+.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0;}
+.brand{display:flex;align-items:center;gap:10px;}
+.brand .mark{width:32px;height:32px;border-radius:9px;}
+.brand .word{font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:var(--ink);}
+.nav-cta{background:var(--ink);color:var(--plaster);border:none;border-radius:11px;padding:11px 20px;font-weight:700;font-size:14px;cursor:pointer;}
+
+/* hero */
+.hero{padding:40px 0 90px;}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;}
+@media (max-width:860px){ .hero-grid{grid-template-columns:1fr;gap:48px;} }
+.eyebrow{font-size:13px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--clay);margin-bottom:14px;}
+.h1{font-size:clamp(34px,5vw,54px);margin-bottom:20px;letter-spacing:-.01em;}
+.h1 em{font-style:normal;color:var(--clay);}
+.sub{font-size:17.5px;color:var(--ink-soft);max-width:480px;margin-bottom:30px;opacity:.9;}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;}
+.btn{display:inline-flex;align-items:center;gap:9px;border:none;cursor:pointer;font-weight:700;font-size:15px;border-radius:13px;padding:15px 24px;text-decoration:none;}
+.btn-primary{background:var(--ink);color:var(--plaster);}
+.btn-text{color:var(--ink);font-weight:700;padding:15px 4px;}
+.trust-note{margin-top:22px;font-size:13.5px;color:var(--ink-soft);opacity:.65;font-weight:600;}
+
+/* hero visual: tilted proof card */
+.hero-visual{position:relative;display:flex;justify-content:center;}
+.proof-mock{width:290px;background:var(--white);border-radius:20px;padding:20px;box-shadow:0 40px 70px -25px rgba(30,58,68,.5);transform:rotate(3.5deg);}
+.proof-mock .top{display:flex;align-items:center;gap:8px;margin-bottom:14px;}
+.proof-mock .badge{width:22px;height:22px;border-radius:50%;background:var(--sage);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.proof-mock .badge .icon{width:12px;height:12px;color:white;}
+.proof-mock .top-t{font-weight:800;color:var(--ink);font-size:13.5px;}
+.proof-mock .photo{aspect-ratio:4/3;border-radius:13px;background:linear-gradient(135deg,var(--sage-soft),var(--plaster-deep));margin-bottom:13px;}
+.proof-mock .meta{font-size:12px;color:var(--ink-soft);opacity:.75;margin-bottom:3px;}
+.proof-mock .note{font-size:12.5px;color:var(--ink-soft);background:var(--plaster-deep);border-radius:10px;padding:11px;margin-top:10px;line-height:1.5;}
+.proof-mock .note b{color:var(--ink);display:block;font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px;}
+
+
+/* problem stats */
+.stats-band{background:var(--ink);color:var(--plaster);}
+.stats-band h2{color:var(--plaster);font-size:clamp(24px,3.4vw,32px);max-width:640px;margin-bottom:44px;}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;}
+@media (max-width:720px){ .stat-grid{grid-template-columns:1fr;gap:30px;} }
+.stat-big{font-family:'Fraunces',serif;font-size:clamp(38px,5vw,52px);color:var(--gold-soft);margin-bottom:8px;}
+.stat-cap{font-size:14.5px;opacity:.8;max-width:280px;}
+
+/* how it works */
+.how-head{max-width:520px;margin-bottom:52px;}
+.how-head h2{font-size:clamp(26px,3.6vw,36px);margin-bottom:14px;}
+.how-head p{font-size:16px;opacity:.85;}
+.step-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+@media (max-width:900px){ .step-grid{grid-template-columns:1fr 1fr;} }
+@media (max-width:560px){ .step-grid{grid-template-columns:1fr;} }
+.step{position:relative;padding-top:18px;border-top:2.5px solid var(--plaster-deep);}
+.step .num{font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--clay);font-weight:500;margin-bottom:14px;}
+.step h3{font-size:17px;margin-bottom:8px;}
+.step p{font-size:14px;opacity:.8;}
+
+/* trust */
+.trust{background:var(--plaster-deep);}
+.trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;}
+@media (max-width:780px){ .trust-grid{grid-template-columns:1fr;gap:32px;} }
+.trust h2{font-size:clamp(24px,3.4vw,32px);margin-bottom:16px;}
+.trust p{font-size:16px;opacity:.85;margin-bottom:0;}
+.trust-list{display:flex;flex-direction:column;gap:18px;}
+.trust-item{display:flex;gap:14px;align-items:flex-start;background:var(--white);padding:18px 20px;border-radius:15px;}
+.trust-item .iw{width:38px;height:38px;border-radius:10px;background:var(--sage-soft);color:var(--sage);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.trust-item .iw .icon{width:19px;height:19px;color:#3d4a34;}
+.trust-item h4{font-size:14.5px;color:var(--ink);font-weight:800;margin-bottom:3px;}
+.trust-item p{font-size:13.5px;opacity:.75;}
+
+/* signup */
+.signup{text-align:center;}
+.signup-inner{max-width:600px;margin:0 auto;}
+.signup h2{font-size:clamp(26px,3.6vw,38px);margin-bottom:14px;}
+.signup > .signup-inner > p{font-size:16.5px;opacity:.85;margin-bottom:38px;}
+.side-toggle{display:flex;gap:10px;background:var(--plaster-deep);padding:6px;border-radius:14px;margin-bottom:26px;}
+.side-btn{flex:1;padding:12px;border:none;border-radius:10px;background:transparent;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink-soft);}
+.side-btn.active{background:var(--white);color:var(--ink);box-shadow:0 4px 12px -6px rgba(30,58,68,.3);}
+.form-card{background:var(--white);border-radius:20px;padding:30px;box-shadow:0 20px 50px -25px rgba(30,58,68,.4);text-align:left;}
+.field{margin-bottom:16px;}
+.field label{display:block;font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-soft);opacity:.7;margin-bottom:7px;}
+.field input,.field select{width:100%;padding:13px 14px;border-radius:11px;border:1.5px solid var(--plaster-deep);background:var(--plaster);font-family:'Karla',sans-serif;font-size:15px;color:var(--ink);}
+.field input:focus,.field select:focus{outline:2px solid var(--gold);outline-offset:1px;}
+.form-card .btn-primary{width:100%;justify-content:center;margin-top:6px;}
+.form-note{font-size:12.5px;opacity:.6;margin-top:14px;text-align:center;}
+
+footer{padding:44px 0 40px;}
+.foot-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;}
+.foot-brand{display:flex;align-items:center;gap:9px;}
+.foot-brand .mark{width:26px;height:26px;border-radius:7px;}
+.foot-brand .word{font-family:'Fraunces',serif;font-weight:600;color:var(--ink);font-size:16px;}
+.foot-note{font-size:13px;opacity:.6;}
+</style>
+</head>
+<body>
+
+<svg style="display:none" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 011 1v9a1 1 0 01-1 1H4a1 1 0 01-1-1V9a1 1 0 011-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13.5" r="3.3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-9.5-9.3C1.2 7.3 3 4.5 6.2 4.5c2 0 3.4 1.1 4.3 2.3.4.5.5.7.5.7s.1-.2.5-.7c.9-1.2 2.3-2.3 4.3-2.3 3.2 0 5 2.8 3.7 6.2C19.5 15.4 12 20 12 20z" fill="currentColor"/></symbol>
+</defs>
+</svg>
+
+<header class="wrap nav">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 512 512" xmlns:xlink="http://www.w3.org/1999/xlink"><rect width="512" height="512" rx="112" fill="#1E3A44"/><polygon points="256,140 388,268 124,268" fill="#F5EFE1"/><path d="M162,266 L350,266 L350,380 A16,16 0 0 1 334,396 L178,396 A16,16 0 0 1 162,380 Z" fill="#F5EFE1"/><rect x="228" y="292" width="56" height="56" rx="6" fill="#C9902E"/></svg>
+    <div class="word">Acasă</div>
+  </div>
+  <button class="nav-cta" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'})">Get early access</button>
+</header>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">For Moldovans abroad</div>
+      <h1 class="h1">Someone to check on Mama, <em>when you can't.</em></h1>
+      <p class="sub">Book a vetted local helper in Chișinău for a check-in, an errand, or a doctor's visit — and see photo and location proof the moment it's done.</p>
+      <div class="cta-row">
+        <a href="#signup" class="btn btn-primary" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'});return false;">Get early access</a>
+        <a href="#how" class="btn btn-text" onclick="document.getElementById('how').scrollIntoView({behavior:'smooth'});return false;">See how it works →</a>
+      </div>
+      <div class="trust-note">Starting in Chișinău · every helper background-checked before their first visit</div>
+    </div>
+    <div class="hero-visual">
+      <div class="proof-mock">
+        <div class="top"><div class="badge"><svg class="icon"><use href="#i-check" xlink:href="#i-check"></use></svg></div><div class="top-t">Visit complete</div></div>
+        <div class="photo"></div>
+        <div class="meta mono">Tue, 11 Aug · 14:32</div>
+        <div class="meta">📍 Confirmed near Chișinău, Botanica</div>
+        <div class="note"><b>Note from Ana</b>Everything's good — she made tea, we chatted a while. Bought the bread and milk from the list.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats-band">
+  <div class="wrap">
+    <h2>A third of Moldova's workforce lives abroad. The parents they left behind are still here.</h2>
+    <div class="stat-grid">
+      <div><div class="stat-big">~1 in 3</div><div class="stat-cap">working-age Moldovans have migrated abroad, permanently or temporarily, in the last decade</div></div>
+      <div><div class="stat-big">22%</div><div class="stat-cap">of Moldova's GDP is money sent home from abroad — among the highest shares of any country</div></div>
+      <div><div class="stat-big">100,000+</div><div class="stat-cap">Moldovan children are growing up with a parent working abroad — and their grandparents often alone too</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <div class="how-head">
+      <h2>How it works</h2>
+      <p>Four steps, and you're never more than a notification away from knowing home is okay.</p>
+    </div>
+    <div class="step-grid">
+      <div class="step"><div class="num">01</div><h3>Request</h3><p>Say what's needed — a check-in, groceries, a ride to the doctor, or a look at something broken.</p></div>
+      <div class="step"><div class="num">02</div><h3>Matched</h3><p>A vetted, background-checked local helper near your family takes it on.</p></div>
+      <div class="step"><div class="num">03</div><h3>Visited</h3><p>They visit, help out, and log everything — a photo, the time, and the location.</p></div>
+      <div class="step"><div class="num">04</div><h3>Confirmed</h3><p>You see it the moment it's done — and so does everyone else in the family, wherever they are.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust">
+  <div class="wrap trust-grid">
+    <div>
+      <h2>Trust isn't a feature here. It's the whole product.</h2>
+      <p>Someone is walking into your parent's home. We're not treating that lightly, and we don't expect you to either.</p>
+    </div>
+    <div class="trust-list">
+      <div class="trust-item"><div class="iw"><svg class="icon"><use href="#i-shield" xlink:href="#i-shield"></use></svg></div><div><h4>Background-checked helpers</h4><p>Every helper is vetted before their first visit — not just self-declared.</p></div></div>
+      <div class="trust-item"><div class="iw"><svg class="icon"><use href="#i-camera" xlink:href="#i-camera"></use></svg></div><div><h4>Proof, not promises</h4><p>Every visit comes back with a timestamped photo and a confirmed location.</p></div></div>
+      <div class="trust-item"><div class="iw"><svg class="icon"><use href="#i-heart" xlink:href="#i-heart"></use></svg></div><div><h4>Shared with the whole family</h4><p>Every sibling abroad sees the same dashboard — no one's left out of the loop.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="signup" id="signup">
+  <div class="wrap signup-inner">
+    <h2>Starting in Chișinău. Expanding from there.</h2>
+    <p>We're onboarding the first families and the first helpers by hand, so tell us a bit and we'll reach out on WhatsApp.</p>
+
+    <div class="side-toggle">
+      <button class="side-btn active" id="tab-family" onclick="setSide('family')">I need this for family</button>
+      <button class="side-btn" id="tab-helper" onclick="setSide('helper')">I'd like to be a helper</button>
+    </div>
+
+    <div class="form-card">
+      <form id="signup-form" onsubmit="return sendToWhatsApp(event)">
+        <div class="field">
+          <label for="f-name">Your name</label>
+          <input id="f-name" type="text" required placeholder="e.g. Dan">
+        </div>
+        <div class="field" id="field-location">
+          <label id="loc-label" for="f-loc">Where's your family in Moldova?</label>
+          <input id="f-loc" type="text" required placeholder="e.g. Chișinău, Botanica">
+        </div>
+        <div class="field">
+          <label for="f-contact">WhatsApp or phone number</label>
+          <input id="f-contact" type="tel" required placeholder="+373 …">
+        </div>
+        <button type="submit" class="btn btn-primary" id="submit-btn">Continue on WhatsApp</button>
+      </form>
+      <div class="form-note">No payment, no commitment — just a real conversation to get started.</div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">
+  <div class="foot-row">
+    <div class="foot-brand">
+      <svg class="mark" viewBox="0 0 512 512" xmlns:xlink="http://www.w3.org/1999/xlink"><rect width="512" height="512" rx="112" fill="#1E3A44"/><polygon points="256,140 388,268 124,268" fill="#F5EFE1"/><path d="M162,266 L350,266 L350,380 A16,16 0 0 1 334,396 L178,396 A16,16 0 0 1 162,380 Z" fill="#F5EFE1"/><rect x="228" y="292" width="56" height="56" rx="6" fill="#C9902E"/></svg>
+      <div class="word">Acasă</div>
+    </div>
+    <div class="foot-note">Built for families stretched across borders.</div>
+  </div>
+</footer>
+
+<script>
+// EDIT THIS: replace with the real WhatsApp number that should receive signups (country code, no + or spaces)
+const WHATSAPP_NUMBER = "373XXXXXXXX";
+
+let side = 'family';
+function setSide(s){
+  side = s;
+  document.getElementById('tab-family').classList.toggle('active', s==='family');
+  document.getElementById('tab-helper').classList.toggle('active', s==='helper');
+  document.getElementById('loc-label').textContent = s==='family' ? "Where's your family in Moldova?" : "Where are you based?";
+  document.getElementById('f-loc').placeholder = s==='family' ? "e.g. Chișinău, Botanica" : "e.g. Chișinău, Ciocana";
+  document.getElementById('submit-btn').textContent = s==='family' ? "Continue on WhatsApp" : "Apply on WhatsApp";
+}
+
+function sendToWhatsApp(e){
+  e.preventDefault();
+  const name = document.getElementById('f-name').value.trim();
+  const loc = document.getElementById('f-loc').value.trim();
+  const contact = document.getElementById('f-contact').value.trim();
+  let msg = side === 'family'
+    ? `Bună! I'm ${name}. I'd like early access to Acasă for my family in ${loc}. You can reach me at ${contact}.`
+    : `Bună! I'm ${name}, based in ${loc}, and I'd like to apply to be a helper on Acasă. You can reach me at ${contact}.`;
+  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+  window.open(url, '_blank');
+  return false;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg width="680" height="200" viewBox="0 0 680 200" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(20,20) scale(0.3125)">
+    <rect width="512" height="512" rx="112" fill="#1E3A44"/>
+    <polygon points="256,140 388,268 124,268" fill="#F5EFE1"/>
+    <path d="M162,266 L350,266 L350,380 A16,16 0 0 1 334,396 L178,396 A16,16 0 0 1 162,380 Z" fill="#F5EFE1"/>
+    <rect x="228" y="292" width="56" height="56" rx="6" fill="#C9902E"/>
+  </g>
+  <text x="220" y="112" font-family="Fraunces, serif" font-weight="600" font-size="64" fill="#1E3A44">Acasă</text>
+  <text x="222" y="146" font-family="Karla, sans-serif" font-weight="600" font-size="17" letter-spacing="2.5" fill="#8B3A2B">HOME, CHECKED ON</text>
+</svg>
